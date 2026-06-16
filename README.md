@@ -12,7 +12,7 @@ The project combines semantic search, vector retrieval, and large language model
 
 ### Concept Quest
 
-![Concept Quest](images/conceptquest interface.png)
+![Concept Quest](images/conceptquestinterface.png)
 
 ### Question Answering
 
