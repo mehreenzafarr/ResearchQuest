@@ -1,0 +1,7 @@
+[theme]
+base="dark"
+
+backgroundColor="#0D1117"          # Rich Dark Gray
+secondaryBackgroundColor="#1E1E1E" # Elevated dark gray for containers
+primaryColor="#06B6D4"              # Cyber Cyan for key UI elements
+textColor="#F1F5F9"                 # Crisp Light Slate text
