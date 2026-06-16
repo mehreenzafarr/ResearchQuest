@@ -51,6 +51,7 @@ The project combines semantic search, vector retrieval, and large language model
 
 ## Architecture
 
+```text
 PDF Upload
     ↓
 Text Extraction (PyPDF)
@@ -72,6 +73,7 @@ Relevant Chunks Retrieved
 Llama 3.1 (Groq)
     ↓
 Grounded Response + Citations
+```
 
 
 ---
@@ -136,6 +138,7 @@ Most PDF chat applications stop at question answering. ResearchQuest extends the
 
 ## Project Structure
 
+```text
 ResearchQuest/
 │
 ├── app.py              # Main Streamlit application
@@ -143,6 +146,7 @@ ResearchQuest/
 ├── requirements.txt
 ├── .env
 └── README.md
+```
 
 
 ---
@@ -152,7 +156,7 @@ ResearchQuest/
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/mehreenzafarr/ResearchQuest>
 cd ResearchQuest
 ```
 
