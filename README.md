@@ -6,6 +6,8 @@ The project combines semantic search, vector retrieval, and large language model
 
 ## Demo
 
+Live Demo: https://researchquest.streamlit.app/
+
 ### Chat Interface
 
 ![Chat Interface](images/chatinterface.png)
